@@ -1,3 +1,4 @@
+import org.apache.commons.collections4.map.StaticBucketMap;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -13,7 +14,7 @@ public class AddProdToCart {
 		PropertiesFileUtility putil=new PropertiesFileUtility();
 		ExcelUtility eutil=new ExcelUtility();
 		WebDriverUtility wutil=new WebDriverUtility();
-		
+		StaticBucketMap var;
 		String BROWSER = putil.toReadDataFromPropFile("Browser");
 		//System.out.println(BROWSER);
 		String URL = putil.toReadDataFromPropFile("Url");
